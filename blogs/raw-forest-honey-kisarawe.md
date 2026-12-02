@@ -61,7 +61,7 @@ Beekeeping in Kisarawe acts as a **forest guardian**. By giving local communitie
 ![Raw forest honey from Satwik Farms Kisarawe — unfiltered and unheated](/images/honey2.jpg)
 
 ### Immune & Respiratory Support
-Raw honey's natural antimicrobial properties make it a centuries-old remedy for sore throats, coughs, and seasonal illness. Its antibacterial activity is driven by the enzyme glucose oxidase, which produces small amounts of hydrogen peroxide — a natural disinfectant.
+Raw honey's natural antimicrobial properties make it a centuries-old remedy for sore throats, coughs, and seasonal illness. Its antibacterial activity is driven by the enzyme glucose oxidase, which produces small amounts of hydrogen peroxide — a natural disinfectant. Among traditional cough remedies, honey also has the best clinical evidence for easing symptoms — see [Health Is Wealth: Taking Care of Our Health During Changing Weather and Extreme Heat](/blog/health-is-wealth-extreme-heat-changing-weather).
 
 ### Natural Wound Healer
 Used topically for thousands of years, raw honey creates a moist, antibacterial environment that supports tissue regeneration in minor burns, cuts, and skin irritations.

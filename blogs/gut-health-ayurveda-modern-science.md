@@ -100,7 +100,7 @@ These symptoms merit proper evaluation, as underlying causes range from function
 ### Targeted Support
 - **Prebiotics:** Dietary fibres (inulin, resistant starch) feed beneficial microbes
 - **Probiotics:** Use strain-specific probiotics for targeted needs
-- **Antibiotic stewardship:** Avoid unnecessary antibiotics; support gut microbiome if antibiotics are unavoidable
+- **Antibiotic stewardship:** [Avoid unnecessary antibiotics](/blog/health-is-wealth-extreme-heat-changing-weather); support gut microbiome if antibiotics are unavoidable
 
 ---
 

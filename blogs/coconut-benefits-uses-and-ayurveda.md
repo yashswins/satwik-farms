@@ -49,7 +49,7 @@ The **lauric acid** in coconut oil has antibacterial properties that *may* act a
 
 ## Coconut in Ayurveda
 
-Ayurveda has long described coconut as **cooling, nourishing and rejuvenating**. It is considered grounding and is traditionally valued for its ability to soothe heat in the body — which is why tender coconut water is such a popular summer drink across coastal India and East Africa.
+Ayurveda has long described coconut as **cooling, nourishing and rejuvenating**. It is considered grounding and is traditionally valued for its ability to soothe heat in the body — which is why tender coconut water is such a popular summer drink across coastal India and East Africa. (For more ways to stay hydrated when temperatures soar, see our guide to [staying healthy in extreme heat](/blog/health-is-wealth-extreme-heat-changing-weather).)
 
 Ayurvedic texts associate coconut with:
 
